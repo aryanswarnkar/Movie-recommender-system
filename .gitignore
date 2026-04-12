@@ -1,0 +1,19 @@
+# --- Large Data Files (Crucial for this project) ---
+similarity.pkl
+
+# --- PyCharm / JetBrains IDE Settings ---
+.idea/
+
+# --- Python Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python Cache Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Streamlit ---
+.streamlit/
